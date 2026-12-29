@@ -65,4 +65,4 @@ backend/    Spring Boot API
 
 ## Source brief
 
-See [`Docs/Job Application Tracker.pdf`](docs/Job%20Application%20Tracker.pdf) for the original project overview and mockup.
+See [`Docs/Job Application Tracker.pdf`](Docs/Job%20Application%20Tracker.pdf) for the original project overview and mockup.
